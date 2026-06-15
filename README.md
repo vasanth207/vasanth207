@@ -1,16 +1,46 @@
-## Hi there 👋
+# Hi 👋, I'm Vasantha Kumara N N
 
-<!--
-**vasanth207/vasanth207** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BE in Artificial Intelligence & Data Science
 
-Here are some ideas to get you started:
+🏫 Siddaganga Institute of Technology
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+## About Me
+
+I am an AI & Data Science student passionate about Data Analytics, Machine Learning, Python Development, and Web Development.
+
+## Technical Skills
+
+- Python
+- SQL
+- Power BI
+- Machine Learning
+- Data Analytics
+- Django
+- FastAPI
+- Git & GitHub
+
+## Projects
+
+### AI Enhanced Village Development System
+AI-powered platform for smart village development focusing on agriculture, healthcare, education, and resource management.
+
+### Automated Legal Document Analysis
+Web application for legal document classification and analysis using Artificial Intelligence.
+
+### Real-Time Product Recommendation System
+Recommendation engine that suggests products based on user behavior and preferences.
+
+## Currently Learning
+
+- Advanced Machine Learning
+- FastAPI
+- Data Engineering
+- Big Data Analytics
+
+## Connect With Me
+
+- LinkedIn:[ linkedin.com/in/vasantha-kumar-nn-a74494383](https://www.linkedin.com/in/vasantha-kumar-nn-a74494383/)
+- Email: vvasanthakumarnn474@gmail.com
+
+⭐ Open to opportunities in Data Analytics, AI/ML, Python Development, and Software Engineering.
 -->
